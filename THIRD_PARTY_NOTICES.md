@@ -1,0 +1,5 @@
+# Third-party notices
+
+Project-owned code is licensed under MIT. Dependencies retain their upstream licenses. The lockfile contains MIT, MIT-0, ISC, BSD-family, Apache-2.0, BlueOak-1.0.0, CC0-1.0 and MIT/Apache alternatives. It also contains MPL-2.0 Lightning CSS and optional native LGPL components in the development toolchain. Preserve upstream notices for redistributed dependencies. If distributing covered binaries or modified covered files, review the corresponding source and license obligations before release. Dependency archives, node_modules and native tool binaries are outside the source distribution. Review actual shipped dependencies and notices before redistributing build or binary packages.
+
+The unmodified Noto Sans TC Regular font in public/fonts is distributed under SIL Open Font License 1.1. The full license and copyright notice accompany it at public/licenses/OFL.txt. Upstream family: https://fonts.google.com/specimen/Noto+Sans+TC . Original asset delivery: Google Fonts Noto Sans TC v40. SHA-256: add35d53f70727657b4509531677c4e3712b67df3d54661efdee5d3a0c16d954.

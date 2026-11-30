@@ -1,0 +1,41 @@
+{
+  "name": "replace-gallery-pages",
+  "pages_build_output_dir": "dist",
+  "compatibility_date": "2026-10-22",
+  "d1_databases": [
+    {
+      "binding": "GALLERY_DB",
+      "database_name": "replace-gallery-db",
+      "database_id": "00000000-0000-0000-0000-000000000000",
+      "migrations_dir": "migrations/gallery"
+    }
+  ],
+  "r2_buckets": [
+    {
+      "binding": "GALLERY_BUCKET",
+      "bucket_name": "replace-private-gallery-bucket"
+    }
+  ],
+  "services": [
+    {
+      "binding": "GALLERY_IMAGE_PROCESSOR",
+      "service": "replace-gallery-image"
+    }
+  ],
+  "durable_objects": {
+    "bindings": [
+      {
+        "name": "GALLERY_RATE_LIMITER",
+        "class_name": "GalleryRateLimitDurableObject",
+        "script_name": "replace-gallery-rate-limit"
+      }
+    ]
+  },
+  "vars": {
+    "GALLERY_ENVIRONMENT": "production",
+    "GALLERY_ANONYMOUS_UPLOAD_ENABLED": "false",
+    "GALLERY_DIAGNOSTICS_ENABLED": "false",
+    "GALLERY_MAINTENANCE_ENABLED": "false",
+    "TURNSTILE_EXPECTED_HOSTNAMES": "gallery.example.com"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "workers_dev": false,
+  "preview_urls": false,
+  "compatibility_date": "2026-10-22",
+  "name": "replace-gallery-image",
+  "main": "src/index.ts",
+  "images": {
+    "binding": "IMAGES"
+  },
+  "vars": {
+    "GALLERY_IMAGE_ENVIRONMENT": "production",
+    "GALLERY_IMAGE_PROCESSING_ENABLED": "false",
+    "GALLERY_WATERMARK_FONT_URL": "https://gallery.example.com/fonts/NotoSansTC-Regular-v40.ttf"
+  }
+}

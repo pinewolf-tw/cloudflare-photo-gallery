@@ -1,0 +1,17 @@
+{
+  "name": "gallery-local",
+  "compatibility_date": "2026-10-22",
+  "d1_databases": [
+    {
+      "binding": "GALLERY_DB",
+      "database_name": "gallery-local",
+      "database_id": "00000000-0000-0000-0000-000000000000",
+      "migrations_dir": "migrations/gallery"
+    }
+  ],
+  "vars": {
+    "GALLERY_ENVIRONMENT": "preview-test",
+    "GALLERY_ANONYMOUS_UPLOAD_ENABLED": "false",
+    "GALLERY_DIAGNOSTICS_ENABLED": "false"
+  }
+}

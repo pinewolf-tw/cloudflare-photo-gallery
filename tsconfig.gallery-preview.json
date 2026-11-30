@@ -1,0 +1,32 @@
+{
+  "compilerOptions": {
+    "target": "es2023",
+    "lib": [
+      "ES2023",
+      "WebWorker"
+    ],
+    "types": [
+      "@cloudflare/workers-types"
+    ],
+    "skipLibCheck": true,
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "resolveJsonModule": true,
+    "allowImportingTsExtensions": true,
+    "verbatimModuleSyntax": true,
+    "moduleDetection": "force",
+    "noEmit": true,
+    "strict": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true
+  },
+  "include": [
+    "gallery-preview/functions",
+    "functions/_lib/galleryD1Repository.ts",
+    "src/gallery/serviceTypes.ts",
+    "src/gallery/types.ts",
+    "gallery-image-worker/src",
+    "gallery-rate-limit-worker/src",
+    "gallery-cleanup-worker/src"
+  ]
+}

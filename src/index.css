@@ -1,0 +1,14 @@
+@import 'tailwindcss';
+@theme {
+  --color-navy-950: #101418;
+  --color-navy-900: #171d22;
+  --color-navy-800: #20292e;
+  --color-cream: #f1f6f4;
+  --color-gold-300: #b2dfd5;
+  --color-gold-400: #90cfc0;
+  --color-gold-500: #73c2ae;
+  --font-display: system-ui, sans-serif;
+}
+body { margin:0; background:#101418; color:#f1f6f4; }
+button:enabled { cursor:pointer; }
+:focus-visible { outline:2px solid #90cfc0; outline-offset:3px; }

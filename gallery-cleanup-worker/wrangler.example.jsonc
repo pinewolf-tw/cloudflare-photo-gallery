@@ -1,0 +1,30 @@
+{
+  "workers_dev": false,
+  "preview_urls": false,
+  "compatibility_date": "2026-10-22",
+  "name": "replace-gallery-cleanup",
+  "main": "src/production.ts",
+  "vars": {
+    "GALLERY_ENVIRONMENT": "production",
+    "GALLERY_CLEANUP_ENABLED": "false",
+    "GALLERY_CLEANUP_TARGET_ID": ""
+  },
+  "triggers": {
+    "crons": [
+      "0 18 * * *"
+    ]
+  },
+  "d1_databases": [
+    {
+      "binding": "GALLERY_DB",
+      "database_name": "replace-gallery-db",
+      "database_id": "00000000-0000-0000-0000-000000000000"
+    }
+  ],
+  "r2_buckets": [
+    {
+      "binding": "GALLERY_BUCKET",
+      "bucket_name": "replace-private-gallery-bucket"
+    }
+  ]
+}

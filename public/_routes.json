@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "include": [
+    "/api/gallery/photos",
+    "/api/gallery/submissions",
+    "/api/gallery/submissions/*/photos",
+    "/api/gallery/submissions/*/finalize",
+    "/gallery-media/*/*/*",
+    "/api/admin/gallery/photos",
+    "/api/admin/gallery/lifecycle",
+    "/api/admin/gallery/photos/approved",
+    "/api/admin/gallery/photos/processing-failed",
+    "/api/admin/gallery/photos/*/approve",
+    "/api/admin/gallery/photos/*/reject",
+    "/api/admin/gallery/photos/*/hide",
+    "/api/admin/gallery/photos/*/preview",
+    "/api/admin/gallery/photos/*/preview/generate"
+  ],
+  "exclude": []
+}

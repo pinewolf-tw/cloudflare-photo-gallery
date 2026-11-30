@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "policyId": "gallery-simple-v1-production-rate-limit",
+  "version": "production-v1",
+  "environment": "production",
+  "status": "APPROVED",
+  "counting": {
+    "unit": "HTTP_REQUEST_ATTEMPT",
+    "reservationReplay": "SAME_RESERVATION_ID_NO_ADDITIONAL_DEBIT",
+    "newHttpRequest": "MAY_DEBIT_AGAIN",
+    "businessIdempotency": "SEPARATE_FROM_RATE_LIMIT_RESERVATION",
+    "automaticRetry": false,
+    "failureMode": "FAIL_CLOSED"
+  },
+  "actions": {
+    "create-draft": {
+      "short": { "windowSeconds": 60, "quota": 3 },
+      "long": { "windowSeconds": 3600, "quota": 10 }
+    },
+    "upload-attempt": {
+      "short": { "windowSeconds": 60, "quota": 12 },
+      "long": { "windowSeconds": 3600, "quota": 60 }
+    },
+    "finalize-attempt": {
+      "short": { "windowSeconds": 60, "quota": 10 },
+      "long": { "windowSeconds": 3600, "quota": 30 }
+    }
+  },
+  "integrity": {
+    "algorithm": "SHA-256",
+    "canonicalization": "gallery-canonical-json-v1",
+    "digest": "6af5ed3ec8bed6be17448cad2a2ebe5d4839f3e63d6cbb7f6d99381da7edefa1"
+  }
+}
