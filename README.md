@@ -30,4 +30,4 @@ The Vite server provides the frontend. Galleries that read or write data also ne
 
 English is the default language. The interface also supports Traditional Chinese and Japanese. Edit the shared site profile in src/gallery/config.ts before building the frontend, Pages and Image Worker together. Original files remain in private R2. Only approved derivatives are made public. Anonymous uploads, image processing and scheduled cleanup are disabled in the initial deployment templates.
 
-This is a 1.0.0 release candidate. Public release requires separate approval. See [third-party notices](THIRD_PARTY_NOTICES.md).
+This is a 1.0.0 source-code release candidate. All 979 local functional and security tests passed, and installation, frontend build, and Pages Functions compilation passed from a clean archive extraction. The standalone edition has not undergone Cloudflare remote integration testing. To deploy it, create and configure your own Cloudflare resources using the deployment guide and templates. Public release requires separate approval. See [third-party notices](THIRD_PARTY_NOTICES.md).

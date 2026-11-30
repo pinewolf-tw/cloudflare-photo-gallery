@@ -1,6 +1,6 @@
 # One-time hosted acceptance plan
 
-Status: proposed. Provisioning and cost approval are required before running it. Use a new account or an account containing no shared deployment resources for this test. No existing environments, credentials, accounts, datasets or bindings may be reused.
+Status: optional reference for self-hosters. This Cloudflare remote integration plan was not executed for the source-code release. Provisioning and cost approval are required before running it. Use a new account or an account containing no shared deployment resources for this test. No existing environments, credentials, accounts, datasets or bindings may be reused.
 
 ## Resource inventory
 
