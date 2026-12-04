@@ -55,9 +55,9 @@ npx wrangler pages deploy dist --project-name YOUR_PAGES
 
 部署範本預設關閉匿名投稿、圖片處理與清理。啟用前請核對綁定及存取控制。建立資源前可查閱[資源需求與費用](docs/RESOURCES.md)。
 
-## 驗證狀態
+## 測試與部署
 
-V1.0.0 已通過 979 項本機測試，並從乾淨的發布封裝完成安裝、前端建置及 Pages Functions 編譯。獨立專案尚未進行 Cloudflare 遠端整合驗收。部署者須自行設定及驗證 Cloudflare 資源。請參閱[發布驗證紀錄](docs/RC_VALIDATION.md)。
+本機測試與建置均已通過。獨立版本尚未進行 Cloudflare 遠端整合測試。請自行設定 Cloudflare 資源並驗證部署結果。
 
 ## 文件索引
 
