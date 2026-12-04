@@ -1,6 +1,6 @@
 # One-time hosted acceptance plan
 
-Status: optional reference for self-hosters. This Cloudflare remote integration plan was not executed for the source-code release. Provisioning and cost approval are required before running it. Use a new account or an account containing no shared deployment resources for this test. No existing environments, credentials, accounts, datasets or bindings may be reused.
+Status: optional reference for self-hosters. This Cloudflare remote integration plan was not executed for the source-code release. Check service limits and potential costs before provisioning. Use a new account or an account containing no shared deployment resources for this test. No existing environments, credentials, accounts, datasets or bindings may be reused.
 
 ## Resource inventory
 
@@ -29,6 +29,6 @@ Use account-scoped operators for Pages, Worker scripts and scheduling, D1 schema
 2. With safe configuration approved, enable image processing and anonymous upload for the isolated run. Submit a small synthetic JPEG/PNG/WebP batch. Check successful verification, missing/invalid Turnstile, rate limiting and replay outcomes. Check idempotent duplicate upload and conflict paths without stressing service quotas.
 3. Verify Access issuer, AUD, expiration and allowlist, including unauthenticated and non-member attempts. Confirm safe preview, approval, rejection, hide, republish and restore. Confirm no public originals, only approved derivatives, no source metadata, expected watermark and thumbnail, and consistent album aliases and pagination.
 4. Keep Cleanup OFF until reviewing the exact first candidate list. Register a new Cleanup ID on only the isolated target. Verify a deliberate mismatch yields no scan or delete. Set synthetic QA records due, enable only the isolated Worker, and observe one actual scheduled invocation. Confirm exact object removal and minimal D1 tombstone, retained unresolved work and no unrelated removal. Disable it again.
-5. Record only scoped, redacted evidence. Obtain approval for destructive teardown, then disable uploads and cleanup, remove the cron, retire Pages and the three Workers, empty and remove only this test bucket, remove only this test D1, and remove the dedicated Access app, widget and temporary deployment permissions. Check the account for orphaned resources and costs after teardown.
+5. Confirm the resource names and scope before teardown. Disable uploads and cleanup, remove the cron, retire Pages and the three Workers, empty and remove only this test bucket, remove only this test D1, and remove the dedicated Access app, widget and temporary deployment permissions. Check the account for orphaned resources and costs after teardown.
 
 Local test results are separate from hosted acceptance. Use the results to assess readiness for your own deployment.

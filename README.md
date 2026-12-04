@@ -55,9 +55,9 @@ npx wrangler pages deploy dist --project-name YOUR_PAGES
 
 The deployment templates start with anonymous uploads, image processing, and cleanup disabled. Verify bindings and access controls before enabling them. Check [resource requirements and costs](docs/RESOURCES.md) before provisioning.
 
-## Validation
+## Testing and deployment
 
-V1.0.0 passed 979 local tests and a clean-archive installation, frontend build, and Pages Functions build. The standalone project has not undergone Cloudflare remote integration testing. Deployers must configure and validate their own Cloudflare resources. See [release validation](docs/RC_VALIDATION.md).
+Local tests and builds pass. The standalone project has not undergone Cloudflare remote integration testing. Configure your own Cloudflare resources and verify your deployment.
 
 ## Documentation
 

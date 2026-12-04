@@ -7,4 +7,4 @@
 - Cloudflare Pages integration, private original storage, verified image processing, rate limits and scheduled retention.
 - Cleanup verifies its environment, D1 and R2 target identities before selecting candidates.
 
-The release ships source code and self-hosting templates. Clean archive installation and builds passed. Standalone Cloudflare remote integration was not performed.
+The release includes source code and self-hosting templates. Local tests and builds passed. Cloudflare remote integration testing has not been performed for the standalone project.
