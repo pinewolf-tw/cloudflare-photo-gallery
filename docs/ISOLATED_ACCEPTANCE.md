@@ -21,7 +21,7 @@ Cost risks: see RESOURCES.md. Use a small synthetic dataset and confirm included
 
 ## Permissions and safety
 
-Use account-scoped operators for Pages, Worker scripts and scheduling, D1 schema, and R2 storage. Grant Access application and policy management and Turnstile widget management only to the operators provisioning them. Binding and configuration reviewers can use read-only access. Use limited scope and lifetime with no deployment token in CI. Store the Turnstile secret and independent HMAC fingerprint key as Pages secrets; restrict app AUD, issuer and allowlist to the isolated Access application. Use the deployed hostname only. Record candidate D1 and R2 identities, private settings and binding IDs in a non-public record.
+Use account-scoped operators for Pages, Worker scripts and scheduling, D1 schema, and R2 storage. Grant Access application and policy management and Turnstile widget management only to the operators provisioning them. Binding and configuration reviewers can use read-only access. Use limited scope and lifetime with no deployment token in CI. Store the Turnstile secret and independent HMAC fingerprint key as Pages secrets; restrict app AUD, issuer and allowlist to the isolated Access application. Use the deployed hostname only. Record test D1 and R2 identities, private settings and binding IDs in a non-public record.
 
 ## Execute in order
 
@@ -31,4 +31,4 @@ Use account-scoped operators for Pages, Worker scripts and scheduling, D1 schema
 4. Keep Cleanup OFF until reviewing the exact first candidate list. Register a new Cleanup ID on only the isolated target. Verify a deliberate mismatch yields no scan or delete. Set synthetic QA records due, enable only the isolated Worker, and observe one actual scheduled invocation. Confirm exact object removal and minimal D1 tombstone, retained unresolved work and no unrelated removal. Disable it again.
 5. Record only scoped, redacted evidence. Obtain approval for destructive teardown, then disable uploads and cleanup, remove the cron, retire Pages and the three Workers, empty and remove only this test bucket, remove only this test D1, and remove the dedicated Access app, widget and temporary deployment permissions. Check the account for orphaned resources and costs after teardown.
 
-Local test results are separate from hosted acceptance. Publishing or changing repository visibility requires separate owner authorization.
+Local test results are separate from hosted acceptance. Use the results to assess readiness for your own deployment.

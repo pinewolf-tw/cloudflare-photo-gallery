@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.0.0 release candidate
+## 1.0.0
 
 - Standalone photo gallery, anonymous batch submission and moderator workflows.
 - Locale catalogs for English, Traditional Chinese and Japanese, including operation status and safety messages.
